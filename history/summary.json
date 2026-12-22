@@ -6,15 +6,15 @@
     "slug": "enablerr-site",
     "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "94.90%",
-    "uptimeWeek": "95.65%",
-    "uptimeMonth": "98.88%",
+    "uptimeDay": "94.24%",
+    "uptimeWeek": "95.55%",
+    "uptimeMonth": "98.86%",
     "uptimeYear": "99.24%",
     "time": 2887,
-    "timeDay": 2873,
-    "timeWeek": 2606,
-    "timeMonth": 2590,
-    "timeYear": 2874,
+    "timeDay": 2862,
+    "timeWeek": 2605,
+    "timeMonth": 2589,
+    "timeYear": 2873,
     "dailyMinutesDown": {
       "2026-06-11": 40,
       "2026-06-12": 119,
@@ -65,7 +65,7 @@
       "2026-12-19": 48,
       "2026-12-20": 18,
       "2026-12-21": 104,
-      "2026-12-22": 42
+      "2026-12-22": 52
     }
   },
   {
@@ -75,15 +75,15 @@
     "slug": "pier4all-site",
     "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "98.86%",
-    "uptimeWeek": "98.36%",
-    "uptimeMonth": "99.51%",
+    "uptimeDay": "98.17%",
+    "uptimeWeek": "98.26%",
+    "uptimeMonth": "99.49%",
     "uptimeYear": "99.11%",
-    "time": 1897,
-    "timeDay": 2090,
-    "timeWeek": 2090,
-    "timeMonth": 2101,
-    "timeYear": 1921,
+    "time": 1899,
+    "timeDay": 2068,
+    "timeWeek": 2087,
+    "timeMonth": 2098,
+    "timeYear": 1920,
     "dailyMinutesDown": {
       "2026-06-06": 80,
       "2026-06-07": 135,
@@ -132,7 +132,7 @@
       "2026-11-24": 47,
       "2026-12-18": 81,
       "2026-12-21": 67,
-      "2026-12-22": 16
+      "2026-12-22": 26
     }
   },
   {
