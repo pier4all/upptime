@@ -4,17 +4,17 @@
     "url": "https://www.enablerr.ch",
     "icon": "https://icons.duckduckgo.com/ip3/www.enablerr.ch.ico",
     "slug": "enablerr-site",
-    "status": "down",
+    "status": "up",
     "uptime": "99.87%",
-    "uptimeDay": "94.95%",
+    "uptimeDay": "94.91%",
     "uptimeWeek": "95.50%",
     "uptimeMonth": "98.84%",
-    "uptimeYear": "99.25%",
-    "time": 2887,
-    "timeDay": 2881,
-    "timeWeek": 2606,
-    "timeMonth": 2591,
-    "timeYear": 2873,
+    "uptimeYear": "99.24%",
+    "time": 2886,
+    "timeDay": 2863,
+    "timeWeek": 2604,
+    "timeMonth": 2589,
+    "timeYear": 2872,
     "dailyMinutesDown": {
       "2026-06-12": 119,
       "2026-06-13": 218,
@@ -64,7 +64,7 @@
       "2026-12-19": 48,
       "2026-12-20": 18,
       "2026-12-21": 104,
-      "2026-12-22": 57
+      "2026-12-22": 58
     }
   },
   {
@@ -72,17 +72,17 @@
     "url": "https://www.pier4all.ch",
     "icon": "https://icons.duckduckgo.com/ip3/www.pier4all.ch.ico",
     "slug": "pier4all-site",
-    "status": "down",
+    "status": "up",
     "uptime": "99.85%",
-    "uptimeDay": "98.91%",
+    "uptimeDay": "98.87%",
     "uptimeWeek": "98.36%",
-    "uptimeMonth": "99.52%",
+    "uptimeMonth": "99.51%",
     "uptimeYear": "99.11%",
-    "time": 1954,
-    "timeDay": 2121,
-    "timeWeek": 2091,
-    "timeMonth": 2101,
-    "timeYear": 1921,
+    "time": 1955,
+    "timeDay": 2134,
+    "timeWeek": 2094,
+    "timeMonth": 2104,
+    "timeYear": 1922,
     "dailyMinutesDown": {
       "2026-06-06": 80,
       "2026-06-07": 135,
@@ -131,7 +131,7 @@
       "2026-11-24": 47,
       "2026-12-18": 81,
       "2026-12-21": 67,
-      "2026-12-22": 15
+      "2026-12-22": 16
     }
   },
   {
