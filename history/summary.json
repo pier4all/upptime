@@ -6,13 +6,13 @@
     "slug": "enablerr-site",
     "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "98.55%",
-    "uptimeWeek": "95.39%",
-    "uptimeMonth": "97.89%",
+    "uptimeDay": "97.89%",
+    "uptimeWeek": "95.33%",
+    "uptimeMonth": "97.87%",
     "uptimeYear": "99.47%",
     "time": 2847,
     "timeDay": 2981,
-    "timeWeek": 2661,
+    "timeWeek": 2659,
     "timeMonth": 2623,
     "timeYear": 2829,
     "dailyMinutesDown": {
@@ -64,7 +64,7 @@
       "2026-12-27": 131,
       "2026-12-28": 87,
       "2026-12-29": 16,
-      "2026-12-30": 5
+      "2026-12-30": 15
     }
   },
   {
@@ -74,13 +74,13 @@
     "slug": "pier4all-site",
     "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.83%",
-    "uptimeMonth": "99.59%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "99.74%",
+    "uptimeMonth": "99.56%",
     "uptimeYear": "99.11%",
     "time": 1915,
     "timeDay": 2283,
-    "timeWeek": 2122,
+    "timeWeek": 2118,
     "timeMonth": 2099,
     "timeYear": 1963,
     "dailyMinutesDown": {
@@ -133,7 +133,7 @@
       "2026-12-21": 67,
       "2026-12-22": 15,
       "2026-12-28": 17,
-      "2026-12-30": 0
+      "2026-12-30": 10
     }
   },
   {
